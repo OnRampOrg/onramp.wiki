@@ -12,6 +12,11 @@ Purpose: to outline our agile development process.  This is a living document an
 
 5. **Done** issues are reviewed one last time by the whole group and closed at the weekly meeting.
 
+
+## Meeting Structure
+
+_TODO: Define meeting structure and how we will do daily standups not exactly daily._
+
 ## Adding a new issue:
 
  * _TODO: describe process for creating a new issue and necessary elements to creating an issue._
