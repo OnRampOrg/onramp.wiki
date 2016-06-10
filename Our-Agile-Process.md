@@ -15,7 +15,30 @@ Purpose: to outline our agile development process.  This is a living document an
 
 ## Meeting Structure
 
-_TODO: Define meeting structure and how we will do daily standups not exactly daily._
+### Weekly Meeting
+
+Because most of the work is done by people on a part-time or volunteer basis, we need to adapt our meeting schedule to involve one face-to-face meeting once a week (for no more than an hour) and bi-weekly asynchronous stand-up meetings to check-in on progress throughout the week.  Below is the schedule using the times and days of the week for the summer.  These can change when we renegotiate the schedule for different semesters.
+
+For Summer 2016 we will meet at **12:30pm in Wing 231**.
+
+#### Agenda
+
+* Brief discussion of any issues that came up through the standups.
+* Review In Progress, Review and Done lists.  Clear anything that needs to be cleared.  Clarify any issues as needed.  Demo items in Review or Done.
+* Review Current Sprint backlog.  Prioritize, assign team members, assign times, clarify tasks.
+* Review New Issues and briefly review Icebox and Next Sprint.
+* Retrospective - what is working and what isn't?
+
+### Bi-weekly Asynchronous Standups
+
+On Monday and Thursday at 3pm (and no later than 9pm) you must give a brief update on your progress by answering the following questions:
+
+1. What did you do over the past few days?
+
+2. What are you planning to do over the next few days?
+
+3. Is there anything that is blocking your progress?
+
 
 ## Adding a new issue:
 
