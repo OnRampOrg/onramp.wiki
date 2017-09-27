@@ -11,7 +11,7 @@
 
 # Authentication Detail
 
-## --- **GET /** ------------------------------------------------------------
+## --- **GET /** ---------------------------------------------------------
 
 HTML message indicating if the server is running or not.
 
@@ -22,7 +22,7 @@ HTML message indicating if the server is running or not.
 * Running: ```OnRamp Server is running...```
 * Down: ```"Sorry, the OnRamp Server does not seem to be running!"```
 
-## --- **POST /login** ------------------------------------------------------------
+## --- **POST /login** ---------------------------------------------------
 
 Attempt Login
 
@@ -59,7 +59,7 @@ Initial dummy accounts:
 * alice -- notsecret123  (user)
 * admin -- admin123  (admin)
 
-## --- **POST /logout** ------------------------------------------------------------
+## --- **POST /logout** ---------------------------------------------
 
 ### **POST**
 Attempt Logout
@@ -105,7 +105,7 @@ Attempt Logout
 
 # Users Detail
 
-## --- **GET /users** ------------------------------------------------------------
+## --- **GET /users** -----------------------------------------------
 
 (see table above)
 
@@ -168,7 +168,7 @@ Attempt Logout
 }
 ```
 
-## --- **GET /users/:ID** ------------------------------------------------------------
+## --- **GET /users/:ID** ----------------------------------------------
 
 (see table above)
 
@@ -205,14 +205,14 @@ Attempt Logout
 }
 ```
 
-## --- **PUT /users/:ID** ------------------------------------------------------------
+## --- **PUT /users/:ID** ----------------------------------------
 
 (see table above)
 
 **Status: Not Implemented.**
 
 
-## --- **GET /users/:ID/workspaces** ------------------------------------------------------------
+## --- **GET /users/:ID/workspaces** ------------------------------
 
 (see table above)
 
@@ -251,7 +251,7 @@ Attempt Logout
 }
 ```
 
-## --- **GET /users/:ID/jobs** ------------------------------------------------------------
+## --- **GET /users/:ID/jobs** ------------------------------------
 
 (see table above)
 
@@ -425,7 +425,7 @@ Attempt Logout
 }
 ```
 
-## --- **GET /workspaces/:ID** ------------------------------------------------------------
+## --- **GET /workspaces/:ID** -----------------------------------
 
 (see table above)
 
@@ -456,14 +456,14 @@ Attempt Logout
 }
 ```
 
-## --- **PUT /workspaces/:ID** ------------------------------------------------------------
+## --- **PUT /workspaces/:ID** ---------------------------------------
 
 (see table above)
 
 **Status: Not Implemented.**
 
 
-## --- **GET /workspaces/:ID/docs** ------------------------------------------------------------
+## --- **GET /workspaces/:ID/docs** -----------------------------------
 
 (see table above)
 
@@ -486,7 +486,7 @@ Attempt Logout
 }
 ```
 
-## --- **GET /workspaces/:ID/users** ------------------------------------------------------------
+## --- **GET /workspaces/:ID/users** ----------------------------------
 
 (see table above)
 
@@ -526,7 +526,7 @@ Attempt Logout
 ```
 
 
-## --- **GET /workspaces/:ID/pcemodulepairs** ------------------------------------------------------------
+## --- **GET /workspaces/:ID/pcemodulepairs** -----------------------------
 
 (see table above)
 
@@ -592,7 +592,7 @@ Attempt Logout
 ```
 
 
-## --- **GET /workspaces/:ID/jobs** ------------------------------------------------------------
+## --- **GET /workspaces/:ID/jobs** --------------------------------
 
 (see table above)
 
@@ -741,7 +741,7 @@ Attempt Logout
 }
 ```
 
-## --- **GET /pces/:ID** ------------------------------------------------------------
+## --- **GET /pces/:ID** ---------------------------------------------------
 
 (see table above)
 
@@ -782,13 +782,13 @@ Attempt Logout
 }
 ```
 
-## --- **PUT /pces/:ID** ------------------------------------------------------------
+## --- **PUT /pces/:ID** -----------------------------------------------
 
 (see table above)
 
 **Status: Not Implemented.**
 
-## --- **GET /pces/:ID/docs** ------------------------------------------------------------
+## --- **GET /pces/:ID/docs** -------------------------------------------
 
 (see table above)
 
@@ -811,7 +811,7 @@ Attempt Logout
 }
 ```
 
-## --- **GET /pces/:ID/workspaces** ------------------------------------------------------------
+## --- **GET /pces/:ID/workspaces** ------------------------------------
 
 (see table above)
 
@@ -870,7 +870,7 @@ Attempt Logout
 }
 ```
 
-## --- **GET /pces/:ID/modules** ------------------------------------------------------------
+## --- **GET /pces/:ID/modules** -------------------------------------
 
 (see table above)
 
@@ -933,7 +933,7 @@ Attempt Logout
 }
 ```
 
-## --- **GET /pces/:ID/modules/:ID** ------------------------------------------------------------
+## --- **GET /pces/:ID/modules/:ID** -----------------------------------
 
 (see table above)
 
@@ -986,7 +986,7 @@ Module states: (see above)
 }
 ```
 
-## --- **GET /pces/:ID/jobs** ------------------------------------------------------------
+## --- **GET /pces/:ID/jobs** --------------------------------------------
 
 (see table above)
 
@@ -1075,7 +1075,7 @@ Module states: (see above)
 
 # Modules Detail
 
-## --- **GET /modules/** ------------------------------------------------------------
+## --- **GET /modules/** --------------------------------------------
 
 (see table above)
 
@@ -1127,7 +1127,7 @@ Module states: (see above)
 ```
 
 
-## --- **GET /modules/:ID** ------------------------------------------------------------
+## --- **GET /modules/:ID** -----------------------------------------
 
 (see table above)
 
@@ -1162,13 +1162,13 @@ Module states: (see above)
 }
 ```
 
-## --- **PUT /modules/:ID** ------------------------------------------------------------
+## --- **PUT /modules/:ID** -------------------------------------------
 
 (see table above)
 
 **Status: Not Implemented.**
 
-## --- **GET /modules/:ID/docs** ------------------------------------------------------------
+## --- **GET /modules/:ID/docs** ---------------------------------------
 
 (see table above)
 
@@ -1191,7 +1191,7 @@ Module states: (see above)
 }
 ```
 
-## --- **GET /modules/:ID/pces** ------------------------------------------------------------
+## --- **GET /modules/:ID/pces** -------------------------------------
 
 (see table above)
 
@@ -1226,7 +1226,7 @@ Module states: (see above)
 }
 ```
 
-## --- **GET /modules/:ID/jobs** ------------------------------------------------------------
+## --- **GET /modules/:ID/jobs** --------------------------------------
 
 (see table above)
 
@@ -1309,7 +1309,7 @@ Module states: (see above)
 
 # States Detail
 
-## --- **GET /states/jobs/** ------------------------------------------------------------
+## --- **GET /states/jobs/** ------------------------------------------
 
 (see table above)
 
@@ -1344,7 +1344,7 @@ Module states: (see above)
 ```
 
 
-## --- **GET /states/pces/** ------------------------------------------------------------
+## --- **GET /states/pces/** ---------------------------------------
 
 (see table above)
 
@@ -1369,7 +1369,7 @@ Module states: (see above)
 }
 ```
 
-## --- **GET /states/modules/** ------------------------------------------------------------
+## --- **GET /states/modules/** --------------------------------------
 
 (see table above)
 
@@ -1416,7 +1416,7 @@ Module states: (see above)
 
 # Jobs Detail
 
-## --- **GET /jobs/** ------------------------------------------------------------
+## --- **GET /jobs/** -----------------------------------------------
 
 (see table above)
 
@@ -1487,7 +1487,7 @@ Module states: (see above)
 }
 ```
 
-## --- **POST /jobs/** ------------------------------------------------------------
+## --- **POST /jobs/** ----------------------------------------------
 
 (see table above)
 
@@ -1539,7 +1539,7 @@ Module states: (see above)
 ```
 
 
-## --- **GET /jobs/:ID** ------------------------------------------------------------
+## --- **GET /jobs/:ID** -----------------------------------------------
 
 (see table above)
 
@@ -1571,7 +1571,7 @@ Module states: (see above)
 }
 ```
 
-## --- **DELETE /jobs/** ------------------------------------------------------------
+## --- **DELETE /jobs/** --------------------------------------------
 
 (see table above)
 
@@ -1579,7 +1579,7 @@ Module states: (see above)
 
 
 
-## --- **GET /jobs/:ID/data** ------------------------------------------------------------
+## --- **GET /jobs/:ID/data** ----------------------------------------
 
 (see table above)
 
@@ -1626,7 +1626,7 @@ Module states: (see above)
 # Admin Detail
 
 
-## --- **POST /admin/user ** ------------------------------------------------------------
+## --- **POST /admin/user ** -----------------------------------------
 
 (see table above)
 
@@ -1659,14 +1659,14 @@ Module states: (see above)
 }
 ```
 
-## --- **DELETE /admin/user/:ID ** ------------------------------------------------------------
+## --- **DELETE /admin/user/:ID ** ----------------------------------------
 
 (see table above)
 
 **Status: Not Implemented.**
 
 
-## --- **POST /admin/workspace ** ------------------------------------------------------------
+## --- **POST /admin/workspace ** -----------------------------------------
 
 (see table above)
 
@@ -1698,14 +1698,14 @@ Module states: (see above)
 }
 ```
 
-## --- **DELETE /admin/workspace/:ID ** ------------------------------------------------------------
+## --- **DELETE /admin/workspace/:ID ** -------------------------------------
 
 (see table above)
 
 **Status: Not Implemented.**
 
 
-## --- **POST /admin/workspace/:ID/user/:UID ** ------------------------------------------------------------
+## --- **POST /admin/workspace/:ID/user/:UID ** -------------------------------
 
 (see table above)
 
@@ -1736,19 +1736,19 @@ Module states: (see above)
 }
 ```
 
-## --- **DELETE /admin/workspace/:ID/user/:UID ** ------------------------------------------------------------
+## --- **DELETE /admin/workspace/:ID/user/:UID ** ----------------------------------
 
 (see table above)
 
 **Status: Not Implemented.**
 
 
-## --- **POST /admin/workspace/:ID/pcemodulepairs/:PCEID/:MODULEID ** ------------------------------------------------------------
+## --- **POST /admin/workspace/:ID/pcemodulepairs/:PCEID/:MODULEID ** -----------------------
 
 **Status: JJH To Write.**
 
 
-## --- **DELETE /admin/workspace/:ID/pcemodulepairs/:PCEID/:MODULEID  ** ------------------------------------------------------------
+## --- **DELETE /admin/workspace/:ID/pcemodulepairs/:PCEID/:MODULEID  ** ----------------------
 
 (see table above)
 
@@ -1756,8 +1756,7 @@ Module states: (see above)
 
 
 
-## --- **POST /admin/pce ** ------------------------------------------------------------
-
+## --- **POST /admin/pce ** -----------------------------------------------------
 (see table above)
 
 **Status: Done.**
@@ -1800,14 +1799,13 @@ Module states: (see above)
 }
 ```
 
-## --- **DELETE /admin/pce/:ID ** ------------------------------------------------------------
-
+## --- **DELETE /admin/pce/:ID ** -------------------------------------------------
 (see table above)
 
 **Status: Not Implemented.**
 
 
-## --- **GET /admin/pce/:ID/module/:MODULEID ** ------------------------------------------------------------
+## --- **GET /admin/pce/:ID/module/:MODULEID ** ------------------------------------
 
 (see table above)
 
@@ -1854,23 +1852,22 @@ There is no harm calling this over again to check progress - progress is driven 
 }
 ```
 
-## --- **POST /admin/pce/:ID/module/:MODULEID ** ------------------------------------------------------------
+## --- **POST /admin/pce/:ID/module/:MODULEID ** ---------------------------------
 
 (see table above)
 
 
-## --- **DELETE /admin/pce/:ID/module/:MODULEID ** ------------------------------------------------------------
-
+## --- **DELETE /admin/pce/:ID/module/:MODULEID ** -------------------------------
 (see table above)
 
 **Status: Not Implemented.**
 
 
-## --- **POST /admin/module ** ------------------------------------------------------------
+## --- **POST /admin/module ** --------------------------------------------------
 
 (see table above)
 
-## --- **DELETE /admin/module/:ID ** ------------------------------------------------------------
+## --- **DELETE /admin/module/:ID ** -------------------------------------------
 
 (see table above)
 
